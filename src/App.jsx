@@ -19,7 +19,7 @@ const cars = [
     name: "Maruti Suzuki Fronx",
     type: "SUV",
     seats: "5 Seater",
-    image: "/public%20image/2.jpeg",
+    image: "/public/2.jpeg",
     imageFit: "contain",
     desc: "Stylish, comfortable and city-friendly.",
   },
@@ -28,7 +28,7 @@ const cars = [
     type: "Hatchback",
     seats: "5 Seater",
     image:
-      "/public%20image/5.jpeg",
+      "/public/5.jpeg",
       imageFit: "contain",
     desc: "A practical choice for everyday journeys.",
   },
@@ -45,7 +45,7 @@ const cars = [
     type: "SUV",
     seats: "4 Seater",
     image:
-      "/public%20image/6.jpeg",
+      "/public/6.jpeg",
     desc: "An adventurous choice for memorable drives.",
   },
   {
@@ -53,7 +53,7 @@ const cars = [
     type: "SUV",
     seats: "7 Seater",
     image:
-      "/public%20image/3.jpeg",
+      "/public/3.jpeg",
     imageFit: "contain",
     desc: "Rugged comfort for family and group travel.",
   },
@@ -340,7 +340,7 @@ export default function App() {
           <div className="contact-side">
             <img
               className="contact-image"
-              src="/public%20image/1.jpeg"
+              src="/public/1.jpeg"
               alt="Gurudev Car Rental"
             />
             <div className="contact-actions">
